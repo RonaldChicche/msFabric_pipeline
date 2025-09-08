@@ -110,7 +110,7 @@ Se construyeron:
 
 Archivo: [`power_bi/Visualizacion_BI.pptx`](/power_bi/Visualizacion_BI.pptx).  
 
-![Dashboard Power BI](/docs/img/07_resultado_asignacion.png)  
+![Dashboard Power BI](/docs/img/10_powerbi.png)  
 
 ---
 
